@@ -1,0 +1,17 @@
+name: "CognitiveBiasEnv"
+version: "1.0.0"
+author: "Mohith"
+description: "A clinical/cognitive psychology environment for training decision-making agents to identify and overcome cognitive biases."
+difficulty_levels:
+  - easy: "Bandwagon Effect"
+  - medium: "Sunk Cost Fallacy"
+  - hard: "Anchoring + Confirmation Bias"
+reward_system:
+  bias_identification: 0.3
+  rational_action: 0.3
+  reasoning_logic: 0.4
+env_module: "env"
+env_class: "CognitiveBiasEnv"
+deployment:
+  type: "huggingface-space"
+  framework: "docker"
